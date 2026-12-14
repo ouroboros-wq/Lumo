@@ -10,13 +10,15 @@ Lumo translates selected text and screen regions locally on Windows 10 and 11 x6
 
 Use **Ctrl+Alt+S** for screen OCR in English or Russian. Click **Копировать** to copy the result. Edit the source and press **Ctrl+Enter** to translate again. **Esc** hides the window.
 
-Auto mode translates mostly Cyrillic input into English and other text into Russian. Choose a target manually for German, Spanish, French, Chinese or Japanese. The limit is 3,000 characters per request.
+Auto mode translates mostly Cyrillic input into English and other text into Russian. Choose a target manually for German, Spanish, French, Chinese or Japanese. The live counter shows the length of the original and the 3,000-character limit. For longer texts, Lumo shows how many characters to remove.
+
+Drag any edge or corner to resize the window. The size is kept until you quit Lumo. Double-click the header to restore the default width and automatic height.
 
 ## Free use and updates
 
 Starting with v1.0.3, Lumo is closed source and free to use for personal and professional purposes. Share the official download link. Redistribution and resale require permission. See the [terms of use](LICENSE).
 
-For versions 1.0.0–1.0.2, exit Lumo via the tray menu, extract the [update ZIP](https://github.com/ouroboros-wq/Lumo/releases/latest/download/Lumo-Update.zip) into your existing installation folder, replace the matching files and start Lumo.exe. Keep your existing model and engine.
+For versions 1.0.0–1.0.3, exit Lumo via the tray menu, extract the [update ZIP](https://github.com/ouroboros-wq/Lumo/releases/latest/download/Lumo-Update.zip) into your existing installation folder, replace the matching files and start Lumo.exe. Keep your existing model and engine.
 
 ## Requirements and privacy
 
