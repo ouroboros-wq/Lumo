@@ -1,4 +1,4 @@
-﻿Lumo Translate 1.0.4
+﻿Lumo Translate 1.1.0
 Qwen3-4B-Instruct-2507 by Qwen Team, Apache License 2.0
 https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507
 GGUF Q4_K_M quantization by Unsloth, distributed unchanged as qwen.gguf

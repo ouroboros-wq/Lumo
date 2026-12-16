@@ -1,4 +1,6 @@
-# Lumo Translate for Windows
+﻿# Lumo Translate 1.1.0 for Windows
+
+**Proofreader (beta)** — Press Ctrl+Alt+G to review selected text locally. Check names, numbers and meaning before pressing Enter to replace the selection. Esc cancels.
 
 [Download the x64 installer](https://github.com/ouroboros-wq/Lumo/releases/latest/download/Lumo-Setup.exe) · [Русский](README.md)
 
@@ -7,6 +9,8 @@ Lumo translates selected text and screen regions locally on Windows 10 and 11 x6
 1. Run the unsigned installer and select **Установить** (Install). The installer downloads approximately 2.54 GB from GitHub and Hugging Face and checks both SHA-256 hashes. The release includes checksums for the installer and ZIP.
 2. Select **Запустить Lumo** (Launch Lumo). Select text in any editor, hold **Ctrl** and press **C** twice.
 3. Review the translation. When Lumo has focus, press **Enter** to replace the selection. If the chat still has focus, click **Вставить** (Paste) instead. Sending the message is up to you.
+
+Select text and press **Ctrl+Alt+G** for local proofreading. Choose correction, clarity, business, conversational or shortening mode at the bottom left. Green highlights show edits above, red highlights show the affected source below. Edit the source and press **Ctrl+Enter** to rerun. Review the result before pressing **Enter** to replace the original selection or **Esc** to cancel. If Windows UI Automation cannot read the selection, paste manually and copy the result. Replacement uses the clipboard and plain text. The same 3,000-character limit applies.
 
 Use **Ctrl+Alt+S** for screen OCR in English or Russian. Click **Копировать** to copy the result. Edit the source and press **Ctrl+Enter** to translate again. **Esc** hides the window.
 
@@ -18,7 +22,7 @@ Drag any edge or corner to resize the window. The size is kept until you quit Lu
 
 Starting with v1.0.3, Lumo is closed source and free to use for personal and professional purposes. Share the official download link. Redistribution and resale require permission. See the [terms of use](LICENSE).
 
-For versions 1.0.0–1.0.3, exit Lumo via the tray menu, extract the [update ZIP](https://github.com/ouroboros-wq/Lumo/releases/latest/download/Lumo-Update.zip) into your existing installation folder, replace the matching files and start Lumo.exe. Keep your existing model and engine.
+For versions 1.0.0–1.0.4, exit Lumo via the tray menu, extract the [update ZIP](https://github.com/ouroboros-wq/Lumo/releases/latest/download/Lumo-Update.zip) into your existing installation folder, replace the matching files and start Lumo.exe. Keep your existing model and engine.
 
 ## Requirements and privacy
 
